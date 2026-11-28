@@ -12,6 +12,31 @@
 
 Нужны Docker Compose и Python 3.11+. [Команды запуска](docker/checkpoint-1/README.md), настройки — в [compose.yaml](compose.yaml). Датасет создаётся локально из всех 100 частей ClickBench с отбором по хешу.
 
+### КТ-2. Подготовка таблиц
+
+Запустите ClickHouse из корня репозитория.
+
+```bash
+docker compose up --wait clickhouse
+```
+
+Если `.local/data/checkpoint-1-all/` ещё не содержит `hits_small.parquet`, `sample-manifest.json` и `reference.json`, подготовьте их один раз.
+
+```bash
+docker compose run --rm --build download
+docker compose run --rm --build prepare
+```
+
+Создайте четыре варианта и проверьте их по одному Parquet.
+
+```bash
+python3 scripts/checkpoint-2/prepare_tables.py
+```
+
+Скрипт сверяет SHA-256 с манифестом в Git, при необходимости загружает исходную таблицу и готовит варианты A и C, затем B и D. При повторном запуске проверяются существующие таблицы. Результаты сохраняются в `.local/results/checkpoint-2/`.
+
+Для первого сравнения используются `nis_skipping.by_counter_8192` (A) и `nis_skipping.by_counter_2048` (C). [Результаты подготовки и проверки Q01](./artifacts/checkpoint-2/preparation/README.md) · [Отчёт КТ-2](./nis/checkpoints/02.md)
+
 ## Материалы
 
 - [Проект](nis/project.md), [план эксперимента](nis/experiment-plan.md), [КТ-1](nis/checkpoints/01.md).

@@ -1,0 +1,129 @@
+{
+  "started_utc": "2026-11-28T11:00:37.330360+00:00",
+  "server_version": "26.9.27.3",
+  "docker": {
+    "architecture": "aarch64",
+    "cpus": 4,
+    "memory_bytes": 8307818496
+  },
+  "sample_sha256": "dae45e89903e835d8d40b0b223e18d3182d2dc92c78cf37431ce7cb89f3b1af5",
+  "columns": 105,
+  "parquet": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  },
+  "source": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  },
+  "variants": {
+    "A": {
+      "table": "nis_skipping.by_counter_8192",
+      "data": {
+        "rows": 1000659,
+        "distinct_counters": 3830,
+        "distinct_users": 823561,
+        "outside_sample": 0,
+        "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+        "row_hash_xor_hex": "AE6FEE447B77C159"
+      },
+      "q01": {
+        "matched_rows": 1004,
+        "width_sum": 1522846
+      }
+    },
+    "C": {
+      "table": "nis_skipping.by_counter_2048",
+      "data": {
+        "rows": 1000659,
+        "distinct_counters": 3830,
+        "distinct_users": 823561,
+        "outside_sample": 0,
+        "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+        "row_hash_xor_hex": "AE6FEE447B77C159"
+      },
+      "q01": {
+        "matched_rows": 1004,
+        "width_sum": 1522846
+      }
+    },
+    "B": {
+      "table": "nis_skipping.by_user_2048",
+      "data": {
+        "rows": 1000659,
+        "distinct_counters": 3830,
+        "distinct_users": 823561,
+        "outside_sample": 0,
+        "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+        "row_hash_xor_hex": "AE6FEE447B77C159"
+      }
+    },
+    "D": {
+      "table": "nis_skipping.by_user_8192",
+      "data": {
+        "rows": 1000659,
+        "distinct_counters": 3830,
+        "distinct_users": 823561,
+        "outside_sample": 0,
+        "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+        "row_hash_xor_hex": "AE6FEE447B77C159"
+      }
+    }
+  },
+  "q01_expected_from_python": {
+    "matched_rows": 1004,
+    "width_sum": 1522846
+  },
+  "q01_settings": {
+    "log_profile_events": "1",
+    "log_queries": "1",
+    "log_queries_probability": "1",
+    "log_query_settings": "1",
+    "max_memory_usage": "3221225472",
+    "max_threads": "2",
+    "optimize_move_to_prewhere": "0",
+    "use_query_cache": "0",
+    "use_query_condition_cache": "0",
+    "use_skip_indexes": "0",
+    "use_skip_indexes_on_data_read": "0"
+  },
+  "active_merges": 0,
+  "unfinished_mutations": 0,
+  "group_sizes": {
+    "CounterID": {
+      "groups": 3830,
+      "largest_group_rows": 85292,
+      "below_2048": 3765,
+      "from_2048_to_8191": 40,
+      "at_least_8192": 25
+    },
+    "UserID": {
+      "groups": 823561,
+      "largest_group_rows": 307,
+      "below_2048": 823561,
+      "from_2048_to_8191": 0,
+      "at_least_8192": 0
+    }
+  },
+  "disk_before_variants": {
+    "name": "default",
+    "total_space": 31524294656,
+    "free_space": 4887298048,
+    "unreserved_space": 4887298048
+  },
+  "disk_after_variants": {
+    "name": "default",
+    "total_space": 31524294656,
+    "free_space": 3155615744,
+    "unreserved_space": 3155615744
+  },
+  "source_table_bytes": 147247752
+}
