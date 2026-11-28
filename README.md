@@ -15,6 +15,7 @@
 ## Материалы
 
 - [Проект](nis/project.md), [план эксперимента](nis/experiment-plan.md), [КТ-1](nis/checkpoints/01.md).
+- [План КТ-2](checkpoint-2-plan-ru.md) — первое сравнение, задачи участников и материалы сдачи.
 - [Технические проверки](nis/technical-checks.md) и [результат запуска бенчмарка](artifacts/checkpoint-1/benchmark/run.tsv).
 - [Проверка пяти метрик](artifacts/checkpoint-1/metrics/README.md): ответы проверочного запроса, измерения, `EXPLAIN` и сводка повторов.
 - [Создание четырёх таблиц, запросы и настройки сравнения](sql/data-skipping/README.md).
