@@ -26,7 +26,15 @@ def main():
         raise ValueError("Parquet SHA-256 differs from the checkpoint-1 sample")
 
     with duckdb.connect() as db:
-        db.read_parquet(str(args.sample)).create_view("hits")
+        db.read_parquet(str(args.sample)).create_view("raw_hits")
+        # In the published Parquet, EventDate counts days since 1970 and URL is binary.
+        # The SQL workload's URL predicate searches for the literal ASCII string 'google'.
+        db.execute("""
+            CREATE VIEW hits AS SELECT * REPLACE (
+                DATE '1970-01-01' + EventDate::INTEGER AS EventDate,
+                URL::VARCHAR AS URL
+            ) FROM raw_hits
+        """)
         rows = db.execute("SELECT count(*) FROM hits").fetchone()[0]
         if rows != manifest["rows"]:
             raise ValueError(f"Unexpected row count: {rows}")
