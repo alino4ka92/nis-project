@@ -1,0 +1,83 @@
+{
+  "engine": "DuckDB 1.4.3",
+  "sample_sha256": "dae45e89903e835d8d40b0b223e18d3182d2dc92c78cf37431ce7cb89f3b1af5",
+  "rows": 1000659,
+  "answers": {
+    "Q01": {
+      "matched_rows": 1004,
+      "width_sum": 1522846,
+      "selectivity_pct": 0.100334,
+      "sql_sha256": "0dade9a93b3a8e9dd5dbabc0117f29cb6eed6969c91e0ec93793a2cfea93562b"
+    },
+    "Q02": {
+      "matched_rows": 85292,
+      "width_sum": 133807755,
+      "selectivity_pct": 8.523583,
+      "sql_sha256": "375abf349b2b8b36a9044bd128ad0fe4e6c8cfdbb8f614fa107057f787765766"
+    },
+    "Q03": {
+      "matched_rows": 580,
+      "width_sum": 912366,
+      "selectivity_pct": 0.057962,
+      "sql_sha256": "61b14acc96b8514dcb7797cafa117767cfa94259f317d2ed053c472edef48e88"
+    },
+    "Q04": {
+      "matched_rows": 307,
+      "width_sum": 612772,
+      "selectivity_pct": 0.03068,
+      "sql_sha256": "1f87ec9bf5ba269371d1cc57558d10fe57934310d315467fdcdc46f2f7b1532d"
+    },
+    "Q05": {
+      "matched_rows": 1080,
+      "width_sum": 1902864,
+      "selectivity_pct": 0.107929,
+      "sql_sha256": "b68e20871a6751c38e21aa8cd0454b725f734b39554c13e487480d2b4b961bff"
+    },
+    "Q06": {
+      "matched_rows": 6371,
+      "width_sum": 9596064,
+      "selectivity_pct": 0.63668,
+      "sql_sha256": "33ee87d4c7e486905c8773910ecfbb16b28cedfb0e3b53d8f40fd4f3328ba270"
+    },
+    "Q07": {
+      "matched_rows": 157,
+      "width_sum": 241579,
+      "selectivity_pct": 0.01569,
+      "sql_sha256": "8b990538e20350a74271db84d0cff611ded3d8c450bcf2cabf565bc72acba27b"
+    },
+    "Q08": {
+      "matched_rows": 1000659,
+      "width_sum": 1514380538,
+      "selectivity_pct": 100.0,
+      "sql_sha256": "e6e845f7c178b4cedd106bac023c7d19e49cc42b13d91eeb579b8c2aa28eb41b"
+    }
+  },
+  "q03_pct_of_q02": 0.680017,
+  "most_frequent_counter": 3922,
+  "counter_days": [
+    {
+      "counter_id": 62,
+      "date": "2013-07-15",
+      "matched_rows": 7374,
+      "width_sum": 11779353
+    },
+    {
+      "counter_id": 3922,
+      "date": "2013-07-03",
+      "matched_rows": 50565,
+      "width_sum": 79445096
+    },
+    {
+      "counter_id": 3922,
+      "date": "2013-07-23",
+      "matched_rows": 580,
+      "width_sum": 912366
+    },
+    {
+      "counter_id": 3922,
+      "date": "2013-07-31",
+      "matched_rows": 34147,
+      "width_sum": 53450293
+    }
+  ]
+}

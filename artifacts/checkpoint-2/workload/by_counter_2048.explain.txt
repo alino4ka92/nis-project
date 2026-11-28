@@ -1,0 +1,21 @@
+Output: count(), sum(ResolutionWidth)
+
+Aggregating
+│  Keys:
+│  Aggregates: count(), sum(ResolutionWidth)
+│  Skip merging: 0
+└──Filter ((WHERE + Change column names to column identifiers))
+   │  Filter column: CounterID = 251755
+   └──ReadFromMergeTree (nis_skipping.by_counter_2048)
+         Read type: Default
+         Parts: 1 | Granules: 2
+         Output: ResolutionWidth, CounterID
+         Indexes:
+           PrimaryKey
+             Keys:
+               CounterID
+             Condition: (CounterID in [251755, 251755])
+             Parts: 1/1
+             Granules: 2/489
+             Search Algorithm: binary search
+           Ranges: 1
