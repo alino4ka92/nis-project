@@ -1,0 +1,34 @@
+{
+  "parquet": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  },
+  "nis_smoke.hits": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  },
+  "nis_skipping.by_counter_8192": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  },
+  "nis_skipping.by_counter_2048": {
+    "rows": 1000659,
+    "distinct_counters": 3830,
+    "distinct_users": 823561,
+    "outside_sample": 0,
+    "row_hash_sum_hex": "2AF19DB9F4FE8D9D",
+    "row_hash_xor_hex": "AE6FEE447B77C159"
+  }
+}
