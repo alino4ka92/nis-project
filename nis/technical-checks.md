@@ -44,3 +44,7 @@ python3 scripts/checkpoint-1/measure_probe.py
 python3 scripts/checkpoint-1/summarize_metrics.py artifacts/checkpoint-1/metrics
 python3 -m unittest discover -s scripts/checkpoint-1 -p 'test_*.py' -v
 ```
+
+## 8. Подготовка таблиц к КТ-2
+
+Для четырёх вариантов таблицы проверяются состав данных, состояние активных частей и место на диске. Для A и C дополнительно сверяется ответ Q01 с эталоном по Parquet. [Команды подготовки](../README.md#кт-2-подготовка-таблиц) · [Результаты проверки и расчёт затрат хранения](../artifacts/checkpoint-2/preparation/README.md)

@@ -1,0 +1,31 @@
+$ python3 -u scripts/checkpoint-2/measure.py --output-dir .local/results/checkpoint-2-metrics/initial
+Q01; sample: 1000659 rows; expected: {'matched_rows': 1004, 'width_sum': 1522846}
+A: granularity 8192; C: 2048; one Wide part each; max_threads=2; query memory=3 GiB
+Warmups per variant: 1; measured rounds: 6; order: AC / CA
+warmup   1 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+warmup   1 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  1 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  1 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  2 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  2 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  3 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  3 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  4 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  4 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  5 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  5 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  6 C: {'matched_rows': 1004, 'width_sum': 1522846} OK
+measure  6 A: {'matched_rows': 1004, 'width_sum': 1522846} OK
+
+Q01: median [min, max]; warmups excluded
+metric                    A                         C
+elapsed_ms                1 [1, 2]                  1 [1, 2]
+read_rows                 16384 [16384, 16384]      4096 [4096, 4096]
+read_bytes                98304 [98304, 98304]      24576 [24576, 24576]
+cpu_time_us               1632 [1542, 1882]         1613.5 [1489, 2358]
+memory_usage_bytes        287097 [287089, 287249]   328112 [328112, 328112]
+Paired A-C elapsed_ms: [0, 0, 0, 0, 0, -1]
+Read reduction: 0.75 (rows), 0.75 (bytes)
+Timing needs followup: True
+Saved: .local/results/checkpoint-2-metrics/initial
+[exit code: 0]

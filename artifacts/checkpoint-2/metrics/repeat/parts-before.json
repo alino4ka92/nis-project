@@ -1,0 +1,26 @@
+[
+  {
+    "table": "by_counter_2048",
+    "name": "all_1_3_1",
+    "part_type": "Wide",
+    "rows": 1000659,
+    "marks": 489,
+    "marks_bytes": 107742,
+    "primary_key_size": 10863,
+    "data_compressed_bytes": 154278924,
+    "data_uncompressed_bytes": 628618914,
+    "bytes_on_disk": 154408757
+  },
+  {
+    "table": "by_counter_8192",
+    "name": "all_1_3_1",
+    "part_type": "Wide",
+    "rows": 1000659,
+    "marks": 123,
+    "marks_bytes": 46230,
+    "primary_key_size": 2908,
+    "data_compressed_bytes": 147222363,
+    "data_uncompressed_bytes": 628485922,
+    "bytes_on_disk": 147282729
+  }
+]
