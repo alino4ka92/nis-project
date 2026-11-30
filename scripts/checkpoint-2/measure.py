@@ -20,6 +20,29 @@ ROOT = Path(__file__).resolve().parents[2]
 SQL = ROOT / "sql/data-skipping"
 
 
+def validate_definitions(definitions):
+    normalized = []
+    for variant, expected in (("A", 8192), ("C", 2048)):
+        ddl = definitions[variant]
+        settings = re.search(r"\bSETTINGS\s+(.*)\Z", ddl, flags=re.DOTALL)
+        granularity = re.search(
+            r"(?:^|,)\s*index_granularity\s*=\s*([0-9]+)\s*(?=,|;?\s*$)",
+            settings.group(1),
+        ) if settings else None
+        actual = int(granularity.group(1)) if granularity else None
+        if actual != expected:
+            raise ValueError(
+                f"Variant {variant} (nis_skipping.{VARIANTS[variant]}): "
+                f"expected index_granularity={expected}, got {actual if actual is not None else 'missing'}"
+            )
+        start = settings.start(1) + granularity.start(1)
+        end = settings.start(1) + granularity.end(1)
+        normalized.append((ddl[:start] + "GRANULARITY" + ddl[end:])
+                          .replace("nis_skipping." + VARIANTS[variant], "VARIANT"))
+    if normalized[0] != normalized[1] or "index_granularity_bytes = 0" not in normalized[0]:
+        raise ValueError("A/C differ in more than the intended row granularity")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--context")
@@ -129,11 +152,7 @@ def main():
             (output / f"{variant}.sql").write_text(ddl)
             plan = query("EXPLAIN indexes = 1 " + probe, raw=True, database="nis_skipping", table=table)
             (output / f"{variant}.explain.txt").write_text(plan)
-        normalized = [definitions[v].replace("nis_skipping." + VARIANTS[v], "VARIANT")
-                      .replace("index_granularity = " + str(g), "index_granularity = GRANULARITY")
-                      for v, g in (("A", 8192), ("C", 2048))]
-        if normalized[0] != normalized[1] or "index_granularity_bytes = 0" not in normalized[0]:
-            raise ValueError("A/C differ in more than the intended row granularity")
+        validate_definitions(definitions)
         before = parts()
         if (len(before) != 2 or {p["table"] for p in before} != set(VARIANTS.values())
                 or any(p["part_type"] != "Wide" or p["rows"] != manifest["rows"] for p in before)):
