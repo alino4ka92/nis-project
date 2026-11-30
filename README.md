@@ -37,6 +37,29 @@ python3 scripts/checkpoint-2/prepare_tables.py
 
 Для первого сравнения используются `nis_skipping.by_counter_8192` (A) и `nis_skipping.by_counter_2048` (C). [Результаты подготовки и проверки Q01](./artifacts/checkpoint-2/preparation/README.md) · [Отчёт КТ-2](./nis/checkpoints/02.md)
 
+### КТ-2. Измерения Q01
+
+На подготовленных таблицах выполните первую серию: один прогрев и шесть измеряемых повторов каждого варианта с чередованием A/C и C/A.
+
+```bash
+python3 scripts/checkpoint-2/measure.py
+```
+
+Сборщик проверяет ответы, собирает пять метрик и формирует сводку. Путь нового каталога в `.local/results/checkpoint-2-metrics/` выводится в конце. При неустойчивом времени выполните отдельную серию, сохранив первую:
+
+```bash
+python3 scripts/checkpoint-2/measure.py --repeats 12
+```
+
+Пересчитать опубликованные результаты без запуска сервера:
+
+```bash
+python3 scripts/checkpoint-2/summarize.py artifacts/checkpoint-2/metrics/initial
+python3 scripts/checkpoint-2/summarize.py artifacts/checkpoint-2/metrics/repeat
+```
+
+[Измерения, условия и выводы](artifacts/checkpoint-2/metrics/README.md) · [Запись демонстрации](artifacts/checkpoint-2/metrics/demo.mp4)
+
 ## Материалы
 
 - [Проект](nis/project.md), [план эксперимента](nis/experiment-plan.md), [КТ-1](nis/checkpoints/01.md).
@@ -44,5 +67,5 @@ python3 scripts/checkpoint-2/prepare_tables.py
 - [Технические проверки](nis/technical-checks.md) и [результат запуска бенчмарка](artifacts/checkpoint-1/benchmark/run.tsv).
 - [Проверка пяти метрик](artifacts/checkpoint-1/metrics/README.md): ответы проверочного запроса, измерения, `EXPLAIN` и сводка повторов.
 - [Создание четырёх таблиц, запросы и настройки сравнения](sql/data-skipping/README.md).
-- [Код](scripts/checkpoint-1/), [SQL](sql/), [манифест датасета](artifacts/checkpoint-1/clickbench-sample.json). Данные хранятся в Docker volume и `.local/`.
+- Код: [КТ-1](scripts/checkpoint-1/), [КТ-2](scripts/checkpoint-2/). [SQL](sql/), [манифест датасета](artifacts/checkpoint-1/clickbench-sample.json). Данные хранятся в Docker volume и `.local/`.
 - [Состояние](nis/status.md), [результаты](nis/results.md), [финальная сдача](nis/final.md).

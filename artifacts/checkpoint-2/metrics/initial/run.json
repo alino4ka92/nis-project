@@ -1,0 +1,112 @@
+{
+  "run_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067",
+  "status": "complete",
+  "query": "Q01",
+  "variants": {
+    "A": "by_counter_8192",
+    "C": "by_counter_2048"
+  },
+  "warmup_rounds": 1,
+  "measured_rounds": 6,
+  "settings": {
+    "max_threads": 2,
+    "max_memory_usage": 3221225472,
+    "use_query_cache": 0,
+    "use_query_condition_cache": 0,
+    "use_skip_indexes_on_data_read": 0,
+    "use_skip_indexes": 0,
+    "optimize_move_to_prewhere": 0,
+    "log_queries": 1,
+    "log_profile_events": 1,
+    "log_queries_probability": 1,
+    "log_query_settings": 1
+  },
+  "started_at_utc": "2026-11-30T13:27:28.240105+00:00",
+  "command": [
+    "python3",
+    "scripts/checkpoint-2/measure.py",
+    "--output-dir",
+    ".local/results/checkpoint-2-metrics/initial"
+  ],
+  "host_platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "sample_sha256": "dae45e89903e835d8d40b0b223e18d3182d2dc92c78cf37431ce7cb89f3b1af5",
+  "query_sha256": "0dade9a93b3a8e9dd5dbabc0117f29cb6eed6969c91e0ec93793a2cfea93562b",
+  "input_rows": 1000659,
+  "expected_answer": {
+    "matched_rows": 1004,
+    "width_sum": 1522846
+  },
+  "build": {
+    "version": "26.9.27.3",
+    "git_hash": "4bea8b37b2588dd169ac54ac746bb82f09fd2c7b"
+  },
+  "docker_resources": {
+    "Architecture": "x86_64",
+    "NCPU": 16,
+    "MemTotal": 32392790016,
+    "KernelVersion": "6.6.87.2-microsoft-standard-WSL2"
+  },
+  "container_limits": {
+    "NanoCpus": 0,
+    "CpuQuota": 0,
+    "CpuPeriod": 0,
+    "CpusetCpus": "",
+    "Memory": 0,
+    "MemorySwap": 0
+  },
+  "git_head": "54624e7c1487f56f7ef015fc67c02ac3dab4a4bc",
+  "source_sha256": {
+    "scripts/checkpoint-2/measure.py": "4dd432b9c33576ad575e9cb139d1735f230af57853036dae9fec7d24ac2c8768",
+    "scripts/checkpoint-2/summarize.py": "6970a524d068d24f29d97ac7e5e2a4903b5ae609b745dd9c71ea50af7a52265c",
+    "scripts/checkpoint-2/prepare_tables.py": "49f21b2317a3694f45bfae540d4f71d75d6343e0a99c260bceb066e770764ee5",
+    "sql/checkpoint-2-metrics.sql": "c3e6df228903b8b0e4950de403b3c3da386bbc8207116853d525769d85e3090f",
+    "sql/data-skipping/settings.sql": "6a65b3d0bc36d561787bb70cf4ccf071889820d8d9c4d99b43d41d92d09df880"
+  },
+  "effective_settings": [
+    {
+      "name": "log_profile_events",
+      "value": "1"
+    },
+    {
+      "name": "log_queries",
+      "value": "1"
+    },
+    {
+      "name": "log_queries_probability",
+      "value": "1"
+    },
+    {
+      "name": "log_query_settings",
+      "value": "1"
+    },
+    {
+      "name": "max_memory_usage",
+      "value": "3221225472"
+    },
+    {
+      "name": "max_threads",
+      "value": "2"
+    },
+    {
+      "name": "optimize_move_to_prewhere",
+      "value": "0"
+    },
+    {
+      "name": "use_query_cache",
+      "value": "0"
+    },
+    {
+      "name": "use_query_condition_cache",
+      "value": "0"
+    },
+    {
+      "name": "use_skip_indexes",
+      "value": "0"
+    },
+    {
+      "name": "use_skip_indexes_on_data_read",
+      "value": "0"
+    }
+  ],
+  "finished_at_utc": "2026-11-30T13:27:35.451520+00:00"
+}

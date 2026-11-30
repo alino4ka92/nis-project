@@ -1,0 +1,12 @@
+{
+  "paired_difference_ms_median": 0.0,
+  "paired_difference_ms_min": -1,
+  "paired_difference_ms_max": 0,
+  "timer_resolution_ms": 1,
+  "spread_threshold_ms": 1,
+  "needs_followup": true,
+  "criterion": "All paired differences must have one strict sign and their median magnitude must exceed both observed time ranges and 1 ms; confirm in a separate series before claiming speedup.",
+  "time_ratio_A_over_C": 1.0,
+  "read_rows_reduction": 0.75,
+  "read_bytes_reduction": 0.75
+}

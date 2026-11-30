@@ -1,0 +1,14 @@
+{"phase": "warmup", "round": 1, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-warmup1", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "warmup", "round": 1, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-warmup1", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 1, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure1", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 1, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure1", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 2, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure2", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 2, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure2", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 3, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure3", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 3, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure3", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 4, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure4", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 4, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure4", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 5, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure5", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 5, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure5", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 6, "variant": "C", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-C-measure6", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
+{"phase": "measure", "round": 6, "variant": "A", "query_id": "nis-kt2-e3b82c63af9a43d389f677ecc452c067-Q01-A-measure6", "answer": {"matched_rows": 1004, "width_sum": 1522846}}
